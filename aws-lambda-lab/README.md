@@ -24,19 +24,19 @@ Serverless computing lets you run application code without provisioning, patchin
 
 * Region: eu-north-1
 * Compute: AWS Lambda function (detect-and-fix-public-function) configured with Python and environment variables
-* Event Routing: Amazon EventBridge subscriber (detect-public-s3-rule) filtering S3 CloudTrail events and targeting the Lambda function[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span)
+* Event Routing: Amazon EventBridge subscriber (detect-public-s3-rule) filtering S3 CloudTrail events and targeting the Lambda function
 
 ---
 
 ## Screenshots & Proof of Work
 
 ### 1. EventBridge Trigger Configuration
-Configured the EventBridge subscriber pattern and target pointing to the Lambda function[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span).
+Configured the EventBridge subscriber pattern and target pointing to the Lambda function.
 
 ![EventBridge Configuration](./images/eventbridge.png)
 
 ### 2. AWS Lambda Function Snapshot
-Captured the deployed Lambda function configuration and setup[span_5](start_span)[span_5](end_span).
+Captured the deployed Lambda function configuration and setup.
 
 ![Lambda Function Snapshot](./images/lambda.png)
 
