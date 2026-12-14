@@ -45,4 +45,4 @@ A hands-on two-part AWS lab covering relational database provisioning and connec
 ![DynamoDB StudentsTable](images/dynamodb_image.png)
 
 ### 4. AWS Lambda Function Test Execution (200 OK)
-![Lambda Test Result](imageslambda_test.png)
+![Lambda Test Result](images/lambda_test.png)
