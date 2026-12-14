@@ -36,13 +36,13 @@ A hands-on two-part AWS lab covering relational database provisioning and connec
 ## Lab Screenshots
 
 ### 1. Amazon RDS Instance & Connectivity
-![Amazon RDS Instance](rds_image.png)
+![Amazon RDS Instance](images/rds_image.png)
 
 ### 2. MySQL Workbench Schema & Query View
-![MySQL Workbench Schemas](workbench-image.png)
+![MySQL Workbench Schemas](images/workbench-image.png)
 
 ### 3. DynamoDB StudentsTable Items
-![DynamoDB StudentsTable](dynamodb_image.png)
+![DynamoDB StudentsTable](images/dynamodb_image.png)
 
 ### 4. AWS Lambda Function Test Execution (200 OK)
-![Lambda Test Result](lambda_test.png)
+![Lambda Test Result](imageslambda_test.png)
